@@ -2,7 +2,7 @@
 
 Projeto final do curso **SQL para Análise de Dados (EBAC)**. Exploração e análise de uma base de **2.564 clientes** de um banco, feita inteiramente em **SQL no AWS Athena**, com os dados armazenados em um **bucket S3**. O notebook é **bilíngue (PT/EN)** e traz, para cada pergunta de negócio, a *query* utilizada, o resultado e a leitura do insight.
 
-🔗 **Notebook no Kaggle:** <COLE_AQUI_O_LINK_DO_KAGGLE>
+🔗 **Notebook no Kaggle:** <https://www.kaggle.com/code/amandadasilvabatista/credit-eda-and-analysis>
 
 ---
 
